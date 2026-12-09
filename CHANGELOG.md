@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.6.2](https://github.com/sea-of-thieves-france/bot-modmail/compare/4.6.1...4.6.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update python:3.14-slim-bookworm docker digest to b295aff ([#33](https://github.com/sea-of-thieves-france/bot-modmail/issues/33)) ([5602218](https://github.com/sea-of-thieves-france/bot-modmail/commit/560221890814b6e1c84b2e482c139cf0fa06e5a4))
+
 ## [4.6.1](https://github.com/sea-of-thieves-france/bot-modmail/compare/4.6.0...4.6.1) (2026-11-27)
 
 
