@@ -28,7 +28,7 @@ services:
       - 80:8000
 
   mongo:
-    image: mongo@sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b
+    image: mongo@sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5
     restart: always
     # Expose MongoDB on the host for local testing/inspection (e.g. mongosh,
     # Compass). Bound to 127.0.0.1 so it is not reachable from outside this host.
